@@ -1,0 +1,4 @@
+,total_return,volatility,sharpe_ratio,sortino_ratio,max_drawdown,final_portfolio_value
+Risk-Averse RL,7.96%,8.48%,0.896,1.233,9.71%,107962
+Risk-Neutral RL,0.31%,7.49%,-0.179,-0.245,9.57%,100313
+Buy-and-Hold,-0.13%,0.11%,-18.847,-3.929,0.13%,99869
